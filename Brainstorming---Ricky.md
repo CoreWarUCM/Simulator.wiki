@@ -1,12 +1,12 @@
 # Client capabilities
 
 ## Edit red-code
-Simple code editor on the client that allows safely storing and editing programs for later use. Ideas for the editor:
-  *Syntax highlight, i.e color differently instructions from data and registers
-  *Error detection, i.e color red malformed instructions
+Simple code editor on the client that allows safely storing and editing programs for later use. Ideas for the editor:  
+  * **Syntax highlight**, i.e color differently instructions from data and registers  
+  * **Error detection**, i.e color red malformed instructions  
 
 ## Enter a tournament
-Enter a tournament via a session tag [ex: KAVL76] and submit program for competition
+Enter a tournament via a session tag _[ex: KAVL76]_ and submit program for competition
 
 ## Online play with extended game modes
 Continuous multiplayer attack and defend games for out of tournament season gameplay activities.
