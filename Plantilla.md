@@ -16,13 +16,23 @@ Grado: ...
 Mínimo de 35 páginas. Son 25 páginas si es un único estudiante y 5 páginas por cada estudiante adicional.
 -->
 
-# Portada castellano
+<!---# Portada castellano
 
 Work in progress
+-->
 
-# Portada inglés
+<img src = "https://user-images.githubusercontent.com/47497948/143680266-52ceff1f-9782-45d2-893a-e25a3981ab8c.png" width = "1000" height = "1000">
+
+<div style="page-break-after: always;"></div>
+
+<!--# Portada inglés
 
 Work in progress
+-->
+
+<img src = "https://user-images.githubusercontent.com/47497948/143680278-4ef56f87-47db-4bb4-8976-79aface6f74c.png" width = "1000" height = "1000">
+
+<div style="page-break-after: always;"></div>
 
 # Dedicatoria y Agradecimientos
 
@@ -34,15 +44,20 @@ Work in progress
 -->
 
 # Índice
-- [Capítulo 1 - Introducción](#1-intro)
-  - [1.1 Motivación](#1-1mot)
-  - [1.1 Objetivos](#1-2obj)
-  - [1.1 Plan de trabajo](#1-3plan)
-- [Capítulo 2 - Desarrollo](#2-dev)
-- [Capítulo 3 - Otros capítulos](#3-otros)
-- [Capítulo 4 - Resultados](#4-res)
-- [Bibliografía](#fin-bib)
-- [Apéndices](#fin-ape)
+- [Dedicatoria y Agradecimientos](#dedicatoria-y-agradecimientos)
+- [Índice](#índice)
+- [Resumen](#resumen)
+      - [**Palabras clave**](#palabras-clave)
+- [<a name = "intro"></a>Capítulo 1 - Introducción](#capítulo-1---introducción)
+  - [<a name = "1-1mot"></a>1.1 Motivación](#11-motivación)
+  - [<a name = "1-2obj"></a>1.2 Objetivos](#12-objetivos)
+  - [<a name = "1-3plan"></a>1.3 Plan de trabajo](#13-plan-de-trabajo)
+- [<a name = "2-dev"></a>Capítulo 2 - Desarrollo](#capítulo-2---desarrollo)
+- [<a name = "3-otros"></a>Capítulo 3 - Otros capítulos](#capítulo-3---otros-capítulos)
+- [<a name = "4-res"></a>Capítulo 4 - Resultados](#capítulo-4---resultados)
+  - [<a name = "4-1">](#a-name--4-1)
+- [<a name = "fin-bib"></a>Bibliografía](#bibliografía)
+- [<a name = "fin-ape"></a>Apéndices](#apéndices)
 # Resumen
 
 Repositorio de [**CoreWarUCM: Simulador oficial**](https://github.com/CoreWarUCM/Simulator)
