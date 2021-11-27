@@ -19,11 +19,12 @@ Mínimo de 35 páginas. Son 25 páginas si es un único estudiante y 5 páginas 
 <!---# Portada castellano
 
 Work in progress
--->
+
 
 <img src = "https://user-images.githubusercontent.com/47497948/143680557-cbbba8fc-3dff-4e9d-b917-eec07272607f.png" width = "1000" height = "950">
 
 <div style="page-break-after: always;"></div>
+-->
 
 <!--# Portada inglés
 
@@ -37,7 +38,7 @@ Work in progress
 # Dedicatoria y Agradecimientos
 
 Work in progress
-
+-->
 <!---
     La memoria debe incluir la descripción detallada de la propuesta hardware/software
     realizada y ha de contener:
