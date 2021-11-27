@@ -29,7 +29,6 @@ Work in progress
 <!--# Portada inglés
 
 Work in progress
--->
 
 <img src = "https://user-images.githubusercontent.com/47497948/143680613-50a7a0cc-d405-40e0-b6f0-a36dfb45b513.png" width = "1000" height = "950">
 
