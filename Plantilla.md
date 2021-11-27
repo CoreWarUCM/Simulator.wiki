@@ -48,6 +48,9 @@ Nuestra idea principal es actualizar y desarrollar contenido adicional para el j
 
 Repositorio de [**CoreWarUCM: Simulador oficial**](https://github.com/CoreWarUCM/Simulator)
 
+<font size = 2> Palabras clave </font>
+    
+    Insertar aquí las palabras clave: ciberseguridad, corewar, unity, simulador...
 
 # Índice
 - [Capítulo 1 - Introducción](#1intro)
@@ -63,7 +66,6 @@ Repositorio de [**CoreWarUCM: Simulador oficial**](https://github.com/CoreWarUCM
 - [Bibliografía](#fin-bib)
 - [Apéndices](#fin-ape)
 
-#### **Palabras clave**
 <!--- 
     Incluir un resumen y una lista de no más de 10 palabras clave para su búsqueda bibliográfica, ambos en castellano e inglés,
 -->
