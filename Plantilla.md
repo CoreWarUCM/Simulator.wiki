@@ -18,21 +18,20 @@ Mínimo de 35 páginas. Son 25 páginas si es un único estudiante y 5 páginas 
 
 <!---# Portada castellano
 
-Work in progress
--->
 
 <img src = "https://user-images.githubusercontent.com/47497948/143680557-cbbba8fc-3dff-4e9d-b917-eec07272607f.png" width = "1000" height = "950">
 
 <div style="page-break-after: always;"></div>
+-->
 
 <!--# Portada inglés
 
-Work in progress
--->
 
 <img src = "https://user-images.githubusercontent.com/47497948/143680613-50a7a0cc-d405-40e0-b6f0-a36dfb45b513.png" width = "1000" height = "950">
 
 <div style="page-break-after: always;"></div>
+
+-->
 
 # Dedicatoria y Agradecimientos
 
@@ -40,7 +39,6 @@ Work in progress
 
 <!---
     La memoria debe incluir la descripción detallada de la propuesta hardware/software
-    realizada y ha de contener:
 -->
 
 # Resumen
@@ -112,4 +110,4 @@ resultados y discusión crítica y razonada de los mismos, con sus conclusiones
 
 # <a name = "fin-ape"></a>Apéndices
 
-###### <a name = "not1"></a>(1). La gamificación es una técnica de aprendizaje que traslada la mecánica de los juegos al ámbito educativo-profesional con el fin de conseguir mejores resultados: sirve para absorber conocimientos, para mejorar alguna habilidad para recompensar acciones concretas… 
+ <font size="1"><a name = "not1"></a>(1). La gamificación es una técnica de aprendizaje que traslada la mecánica de los juegos al ámbito educativo-profesional con el fin de conseguir mejores resultados: sirve para absorber conocimientos, para mejorar alguna habilidad para recompensar acciones concretas… </font>
