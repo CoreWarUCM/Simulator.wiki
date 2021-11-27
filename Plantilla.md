@@ -21,7 +21,7 @@ Mínimo de 35 páginas. Son 25 páginas si es un único estudiante y 5 páginas 
 Work in progress
 -->
 
-<img src = "https://user-images.githubusercontent.com/47497948/143680266-52ceff1f-9782-45d2-893a-e25a3981ab8c.png" width = "1000" height = "1000">
+<img src = "https://user-images.githubusercontent.com/47497948/143680557-cbbba8fc-3dff-4e9d-b917-eec07272607f.png" width = "1000" height = "950">
 
 <div style="page-break-after: always;"></div>
 
@@ -30,7 +30,7 @@ Work in progress
 Work in progress
 -->
 
-<img src = "https://user-images.githubusercontent.com/47497948/143680278-4ef56f87-47db-4bb4-8976-79aface6f74c.png" width = "1000" height = "1000">
+<img src = "https://user-images.githubusercontent.com/47497948/143680613-50a7a0cc-d405-40e0-b6f0-a36dfb45b513.png" width = "1000" height = "950">
 
 <div style="page-break-after: always;"></div>
 
