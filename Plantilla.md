@@ -42,7 +42,7 @@ Work in progress
 -->
 
 # Resumen
-El objetivo principal es _gamificar_<sup>[(1)](#not1)</sup> y, en la medida de lo posible, mejorar el juego [CoreWar](https://es.wikipedia.org/wiki/Core_War) mediante **Unity**. 
+El objetivo principal es _gamificar_<sup>[1](#not1)</sup> y, en la medida de lo posible, mejorar el juego [CoreWar](https://es.wikipedia.org/wiki/Core_War) mediante **Unity**. 
 
 Nuestra idea principal es actualizar y desarrollar contenido adicional para el juego, debido a que actualmente lo encontramos un poco anticuado y queremos que el juego brille por sí solo, es decir, que sea atractivo no solo por la publicidad y la organización que recibe por parte del equipo que promueve su uso para torneos o para enseñar conceptos básicos de programación en ensamblador (entro otros), sino que sea capaz de atraer más gente porque _a priori_ pueda atraer a más gente por sus mecánicas.
 
@@ -112,4 +112,4 @@ resultados y discusión crítica y razonada de los mismos, con sus conclusiones
 
 # <a name = "fin-ape"></a>Apéndices
 
- <font size="1"><a name = "not1"></a>(1). La gamificación es una técnica de aprendizaje que traslada la mecánica de los juegos al ámbito educativo-profesional con el fin de conseguir mejores resultados: sirve para absorber conocimientos, para mejorar alguna habilidad para recompensar acciones concretas… </font>
+ <font size="1"><a name = "not1"></a>1. La gamificación es una técnica de aprendizaje que traslada la mecánica de los juegos al ámbito educativo-profesional con el fin de conseguir mejores resultados: sirve para absorber conocimientos, para mejorar alguna habilidad para recompensar acciones concretas… </font>
